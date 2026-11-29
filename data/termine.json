@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-11-29T13:31:21Z",
+ "stand": "2026-11-29T14:17:02Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -417,7 +417,7 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false,
+     "bestaetigt": true,
      "spieler": "Max, Bary, Richi",
      "einzel": [
       {
@@ -499,14 +499,14 @@
      "runde": 7,
      "ha": "H",
      "gegner": "KONT7",
-     "status": "upcoming",
-     "punkteEigen": null,
-     "punkteGegner": null,
+     "status": "past",
+     "punkteEigen": 6,
+     "punkteGegner": 2,
      "datum": "2026-11-27",
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": true
     },
     {
      "durchgang": 1,
@@ -1111,14 +1111,14 @@
      "runde": 7,
      "ha": "A",
      "gegner": "SGPF13",
-     "status": "upcoming",
-     "punkteEigen": null,
-     "punkteGegner": null,
+     "status": "past",
+     "punkteEigen": 1,
+     "punkteGegner": 6,
      "datum": "2026-11-26",
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false,
+     "bestaetigt": true,
      "spieler": "Norbert, Thierry, Thom"
     },
     {
