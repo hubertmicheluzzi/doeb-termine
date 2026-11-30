@@ -1,6 +1,6 @@
 {
  "format": "doeb-tabellen/1",
- "stand": "2026-11-29T14:17:03Z",
+ "stand": "2026-11-30T23:17:03Z",
  "bewerbe": {
   "v1": {
    "label": "V1",
@@ -275,10 +275,21 @@
    "label": "W1",
    "farbe": "w1",
    "liga": "WTTV, 3. Klasse B",
-   "stand": "2026-11-29",
+   "stand": "2026-12-01",
    "tabelle": [
     {
      "platz": 1,
+     "mannschaft": "NFS7",
+     "spiele": 8,
+     "siege": 6,
+     "unentschieden": 1,
+     "niederlagen": 1,
+     "einzel": "44:23",
+     "punkte": 13,
+     "eigen": false
+    },
+    {
+     "platz": 2,
      "mannschaft": "SGWF8",
      "spiele": 8,
      "siege": 6,
@@ -289,7 +300,7 @@
      "eigen": false
     },
     {
-     "platz": 2,
+     "platz": 3,
      "mannschaft": "HAK2",
      "spiele": 7,
      "siege": 5,
@@ -297,17 +308,6 @@
      "niederlagen": 0,
      "einzel": "41:21",
      "punkte": 12,
-     "eigen": false
-    },
-    {
-     "platz": 3,
-     "mannschaft": "NFS7",
-     "spiele": 7,
-     "siege": 5,
-     "unentschieden": 1,
-     "niederlagen": 1,
-     "einzel": "38:21",
-     "punkte": 11,
      "eigen": false
     },
     {
@@ -368,11 +368,11 @@
     {
      "platz": 9,
      "mannschaft": "KONT7",
-     "spiele": 7,
+     "spiele": 8,
      "siege": 1,
      "unentschieden": 1,
-     "niederlagen": 5,
-     "einzel": "23:39",
+     "niederlagen": 6,
+     "einzel": "25:45",
      "punkte": 3,
      "eigen": false
     },
