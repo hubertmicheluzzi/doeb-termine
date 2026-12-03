@@ -1,6 +1,6 @@
 {
  "format": "doeb-tabellen/1",
- "stand": "2026-12-03T00:17:03Z",
+ "stand": "2026-12-03T22:47:03Z",
  "bewerbe": {
   "v1": {
    "label": "V1",
@@ -393,38 +393,38 @@
    "label": "W2",
    "farbe": "w2",
    "liga": "WTTV, Gruppe VIb",
-   "stand": "2026-11-29",
+   "stand": "2026-12-03",
    "tabelle": [
     {
      "platz": 1,
+     "mannschaft": "SGPF13",
+     "spiele": 7,
+     "siege": 5,
+     "unentschieden": 1,
+     "niederlagen": 1,
+     "einzel": "39:23",
+     "punkte": 11,
+     "eigen": false
+    },
+    {
+     "platz": 2,
+     "mannschaft": "TYR1",
+     "spiele": 7,
+     "siege": 5,
+     "unentschieden": 1,
+     "niederlagen": 1,
+     "einzel": "38:25",
+     "punkte": 11,
+     "eigen": false
+    },
+    {
+     "platz": 3,
      "mannschaft": "NFS14",
      "spiele": 6,
      "siege": 5,
      "unentschieden": 0,
      "niederlagen": 1,
      "einzel": "32:14",
-     "punkte": 10,
-     "eigen": false
-    },
-    {
-     "platz": 2,
-     "mannschaft": "SGPF13",
-     "spiele": 6,
-     "siege": 5,
-     "unentschieden": 0,
-     "niederlagen": 1,
-     "einzel": "34:18",
-     "punkte": 10,
-     "eigen": false
-    },
-    {
-     "platz": 3,
-     "mannschaft": "TYR1",
-     "spiele": 6,
-     "siege": 5,
-     "unentschieden": 0,
-     "niederlagen": 1,
-     "einzel": "33:20",
      "punkte": 10,
      "eigen": false
     },
