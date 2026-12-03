@@ -1,6 +1,6 @@
 {
  "format": "doeb-tabellen/1",
- "stand": "2026-11-30T23:17:03Z",
+ "stand": "2026-12-03T00:17:03Z",
  "bewerbe": {
   "v1": {
    "label": "V1",
@@ -275,7 +275,7 @@
    "label": "W1",
    "farbe": "w1",
    "liga": "WTTV, 3. Klasse B",
-   "stand": "2026-12-01",
+   "stand": "2026-12-03",
    "tabelle": [
     {
      "platz": 1,
@@ -312,6 +312,17 @@
     },
     {
      "platz": 4,
+     "mannschaft": "SSH2",
+     "spiele": 8,
+     "siege": 3,
+     "unentschieden": 2,
+     "niederlagen": 3,
+     "einzel": "36:35",
+     "punkte": 8,
+     "eigen": false
+    },
+    {
+     "platz": 5,
      "mannschaft": "LSV6",
      "spiele": 7,
      "siege": 3,
@@ -319,17 +330,6 @@
      "niederlagen": 2,
      "einzel": "34:33",
      "punkte": 8,
-     "eigen": false
-    },
-    {
-     "platz": 5,
-     "mannschaft": "SSH2",
-     "spiele": 7,
-     "siege": 3,
-     "unentschieden": 1,
-     "niederlagen": 3,
-     "einzel": "31:30",
-     "punkte": 7,
      "eigen": false
     },
     {
@@ -379,12 +379,12 @@
     {
      "platz": 10,
      "mannschaft": "OLYM4",
-     "spiele": 7,
+     "spiele": 8,
      "siege": 0,
-     "unentschieden": 0,
+     "unentschieden": 1,
      "niederlagen": 7,
-     "einzel": "18:43",
-     "punkte": 0,
+     "einzel": "23:48",
+     "punkte": 1,
      "eigen": false
     }
    ]
