@@ -1,6 +1,6 @@
 {
  "format": "doeb-spieler/1",
- "stand": "2026-11-29T15:47:04Z",
+ "stand": "2026-12-04T00:47:04Z",
  "bewerbe": {
   "w1": {
    "label": "W1",
@@ -31,12 +31,12 @@
   {
    "name": "Bary",
    "einzel": [
-    24,
+    27,
     12
    ],
    "saetze": [
-    84,
-    59
+    93,
+    60
    ],
    "doppel": [
     0,
@@ -44,9 +44,48 @@
    ],
    "teams": {
     "v1": 8,
-    "w1": 7
+    "w1": 8
    },
    "spiele": [
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "VII",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Rick",
+     "gegnerTeam": "LSV6",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "IV",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Alex",
+     "gegnerTeam": "LSV6",
+     "saetze": "3:0",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "II",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Maren",
+     "gegnerTeam": "LSV6",
+     "saetze": "3:0",
+     "sieg": true
+    },
     {
      "datum": "2026-11-27",
      "bewerb": "w1",
@@ -1551,22 +1590,74 @@
   {
    "name": "Richi",
    "einzel": [
-    16,
-    8
+    17,
+    10
    ],
    "saetze": [
-    60,
-    43
+    65,
+    51
    ],
    "doppel": [
     2,
-    7
+    8
    ],
    "teams": {
     "v1": 4,
-    "w1": 7
+    "w1": 8
    },
    "spiele": [
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "VIII",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Alex",
+     "gegnerTeam": "LSV6",
+     "saetze": "3:2",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "VI",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Maren",
+     "gegnerTeam": "LSV6",
+     "saetze": "0:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "Max",
+     "gegner": "Maren / Rick",
+     "gegnerTeam": "LSV6",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "III",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Rick",
+     "gegnerTeam": "LSV6",
+     "saetze": "2:3",
+     "sieg": false
+    },
     {
      "datum": "2026-11-27",
      "bewerb": "w1",
@@ -2535,148 +2626,76 @@
    ]
   },
   {
-   "name": "Erik",
-   "einzel": [
-    6,
-    0
-   ],
-   "saetze": [
-    18,
-    6
-   ],
-   "doppel": [
-    1,
-    1
-   ],
-   "teams": {
-    "v1": 2
-   },
-   "spiele": [
-    {
-     "datum": "2026-11-11",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.8",
-     "nr": "VII",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Albert",
-     "gegnerTeam": "BTTC 1",
-     "saetze": "3:1",
-     "sieg": true
-    },
-    {
-     "datum": "2026-11-11",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.8",
-     "nr": "V",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Wolfgang",
-     "gegnerTeam": "BTTC 1",
-     "saetze": "3:1",
-     "sieg": true
-    },
-    {
-     "datum": "2026-11-11",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.8",
-     "nr": "IIIA",
-     "art": "Doppel",
-     "partner": "HM",
-     "gegner": "Albert / Albert",
-     "gegnerTeam": "BTTC 1",
-     "saetze": "2:3",
-     "sieg": false
-    },
-    {
-     "datum": "2026-11-11",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.8",
-     "nr": "III",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Albert",
-     "gegnerTeam": "BTTC 1",
-     "saetze": "3:2",
-     "sieg": true
-    },
-    {
-     "datum": "2026-10-22",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.6",
-     "nr": "VII",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Sasa",
-     "gegnerTeam": "WILI 4",
-     "saetze": "3:1",
-     "sieg": true
-    },
-    {
-     "datum": "2026-10-22",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.6",
-     "nr": "V",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Robert",
-     "gegnerTeam": "WILI 4",
-     "saetze": "3:1",
-     "sieg": true
-    },
-    {
-     "datum": "2026-10-22",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.6",
-     "nr": "IIIA",
-     "art": "Doppel",
-     "partner": "HM",
-     "gegner": "Jan / Robert",
-     "gegnerTeam": "WILI 4",
-     "saetze": "3:1",
-     "sieg": true
-    },
-    {
-     "datum": "2026-10-22",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.6",
-     "nr": "III",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Jan",
-     "gegnerTeam": "WILI 4",
-     "saetze": "3:0",
-     "sieg": true
-    }
-   ]
-  },
-  {
    "name": "Max",
    "einzel": [
-    5,
-    14
+    6,
+    16
    ],
    "saetze": [
-    30,
-    47
+    34,
+    54
    ],
    "doppel": [
     2,
-    6
+    7
    ],
    "teams": {
     "v1": 1,
-    "w1": 7
+    "w1": 8
    },
    "spiele": [
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "V",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Rick",
+     "gegnerTeam": "LSV6",
+     "saetze": "0:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "IX",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Maren",
+     "gegnerTeam": "LSV6",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "Richi",
+     "gegner": "Maren / Rick",
+     "gegnerTeam": "LSV6",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "I",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Alex",
+     "gegnerTeam": "LSV6",
+     "saetze": "1:3",
+     "sieg": false
+    },
     {
      "datum": "2026-11-27",
      "bewerb": "w1",
@@ -3026,6 +3045,130 @@
      "gegner": "Martin",
      "gegnerTeam": "BKA 1",
      "saetze": "3:2",
+     "sieg": true
+    }
+   ]
+  },
+  {
+   "name": "Erik",
+   "einzel": [
+    6,
+    0
+   ],
+   "saetze": [
+    18,
+    6
+   ],
+   "doppel": [
+    1,
+    1
+   ],
+   "teams": {
+    "v1": 2
+   },
+   "spiele": [
+    {
+     "datum": "2026-11-11",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.8",
+     "nr": "VII",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Albert",
+     "gegnerTeam": "BTTC 1",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-11-11",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.8",
+     "nr": "V",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Wolfgang",
+     "gegnerTeam": "BTTC 1",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-11-11",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.8",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "HM",
+     "gegner": "Albert / Albert",
+     "gegnerTeam": "BTTC 1",
+     "saetze": "2:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-11-11",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.8",
+     "nr": "III",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Albert",
+     "gegnerTeam": "BTTC 1",
+     "saetze": "3:2",
+     "sieg": true
+    },
+    {
+     "datum": "2026-10-22",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.6",
+     "nr": "VII",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Sasa",
+     "gegnerTeam": "WILI 4",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-10-22",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.6",
+     "nr": "V",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Robert",
+     "gegnerTeam": "WILI 4",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-10-22",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.6",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "HM",
+     "gegner": "Jan / Robert",
+     "gegnerTeam": "WILI 4",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-10-22",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.6",
+     "nr": "III",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Jan",
+     "gegnerTeam": "WILI 4",
+     "saetze": "3:0",
      "sieg": true
     }
    ]
@@ -4468,17 +4611,28 @@
    "paar": "Max / Richi",
    "bilanz": [
     2,
-    6
+    7
    ],
    "saetze": [
-    11,
-    19
+    12,
+    22
    ],
    "teams": {
     "v1": 1,
-    "w1": 7
+    "w1": 8
    },
    "spiele": [
+    {
+     "datum": "2026-12-03",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.8",
+     "nr": "IIIA",
+     "gegner": "Maren / Rick",
+     "gegnerTeam": "LSV6",
+     "saetze": "1:3",
+     "sieg": false
+    },
     {
      "datum": "2026-11-27",
      "bewerb": "w1",

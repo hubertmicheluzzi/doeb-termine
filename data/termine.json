@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-04T00:17:02Z",
+ "stand": "2026-12-04T00:47:02Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -587,7 +587,90 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": false,
+     "spieler": "Max, Bary, Richi",
+     "einzel": [
+      {
+       "nr": "I",
+       "art": "Einzel",
+       "spieler": "Max",
+       "gegner": "Alex",
+       "saetze": "1:3",
+       "sieg": false
+      },
+      {
+       "nr": "II",
+       "art": "Einzel",
+       "spieler": "Bary",
+       "gegner": "Maren",
+       "saetze": "3:0",
+       "sieg": true
+      },
+      {
+       "nr": "III",
+       "art": "Einzel",
+       "spieler": "Richi",
+       "gegner": "Rick",
+       "saetze": "2:3",
+       "sieg": false
+      },
+      {
+       "nr": "IIIA",
+       "art": "Doppel",
+       "spieler": "Max / Richi",
+       "gegner": "Maren / Rick",
+       "saetze": "1:3",
+       "sieg": false
+      },
+      {
+       "nr": "IV",
+       "art": "Einzel",
+       "spieler": "Bary",
+       "gegner": "Alex",
+       "saetze": "3:0",
+       "sieg": true
+      },
+      {
+       "nr": "V",
+       "art": "Einzel",
+       "spieler": "Max",
+       "gegner": "Rick",
+       "saetze": "0:3",
+       "sieg": false
+      },
+      {
+       "nr": "VI",
+       "art": "Einzel",
+       "spieler": "Richi",
+       "gegner": "Maren",
+       "saetze": "0:3",
+       "sieg": false
+      },
+      {
+       "nr": "VII",
+       "art": "Einzel",
+       "spieler": "Bary",
+       "gegner": "Rick",
+       "saetze": "3:1",
+       "sieg": true
+      },
+      {
+       "nr": "VIII",
+       "art": "Einzel",
+       "spieler": "Richi",
+       "gegner": "Alex",
+       "saetze": "3:2",
+       "sieg": true
+      },
+      {
+       "nr": "IX",
+       "art": "Einzel",
+       "spieler": "Max",
+       "gegner": "Maren",
+       "saetze": "3:1",
+       "sieg": true
+      }
+     ]
     },
     {
      "durchgang": 1,
