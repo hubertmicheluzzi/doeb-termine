@@ -1,6 +1,6 @@
 {
  "format": "doeb-spieler/1",
- "stand": "2026-12-04T00:47:04Z",
+ "stand": "2026-12-04T22:47:04Z",
  "bewerbe": {
   "w1": {
    "label": "W1",
@@ -3177,21 +3177,60 @@
    "name": "Thom",
    "einzel": [
     7,
-    12
+    14
    ],
    "saetze": [
-    33,
-    48
+    34,
+    54
    ],
    "doppel": [
     0,
-    6
+    7
    ],
    "teams": {
     "v2": 2,
-    "w2": 6
+    "w2": 7
    },
    "spiele": [
+    {
+     "datum": "2026-12-04",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.8",
+     "nr": "V",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Lukas",
+     "gegnerTeam": "LSV13",
+     "saetze": "0:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-04",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.8",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "–",
+     "gegner": "Michael / Martin",
+     "gegnerTeam": "LSV13",
+     "saetze": "0:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-04",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.8",
+     "nr": "III",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Martin",
+     "gegnerTeam": "LSV13",
+     "saetze": "1:3",
+     "sieg": false
+    },
     {
      "datum": "2026-11-26",
      "bewerb": "w2",
@@ -4563,20 +4602,46 @@
    "name": "Nobi",
    "einzel": [
     0,
-    2
+    4
    ],
    "saetze": [
     0,
-    6
+    12
    ],
    "doppel": [
     0,
     0
    ],
    "teams": {
-    "w2": 1
+    "w2": 2
    },
    "spiele": [
+    {
+     "datum": "2026-12-04",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.8",
+     "nr": "IV",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Michael",
+     "gegnerTeam": "LSV13",
+     "saetze": "0:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-04",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.8",
+     "nr": "I",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Lukas",
+     "gegnerTeam": "LSV13",
+     "saetze": "0:3",
+     "sieg": false
+    },
     {
      "datum": "2026-11-26",
      "bewerb": "w2",

@@ -1,6 +1,6 @@
 {
  "format": "doeb-tabellen/1",
- "stand": "2026-12-04T22:17:03Z",
+ "stand": "2026-12-04T22:47:03Z",
  "bewerbe": {
   "v1": {
    "label": "V1",
@@ -408,6 +408,17 @@
     },
     {
      "platz": 2,
+     "mannschaft": "LSV13",
+     "spiele": 8,
+     "siege": 5,
+     "unentschieden": 1,
+     "niederlagen": 2,
+     "einzel": "43:25",
+     "punkte": 11,
+     "eigen": false
+    },
+    {
+     "platz": 3,
      "mannschaft": "SGPF13",
      "spiele": 7,
      "siege": 5,
@@ -418,7 +429,7 @@
      "eigen": false
     },
     {
-     "platz": 3,
+     "platz": 4,
      "mannschaft": "TYR1",
      "spiele": 7,
      "siege": 5,
@@ -426,17 +437,6 @@
      "niederlagen": 1,
      "einzel": "38:25",
      "punkte": 11,
-     "eigen": false
-    },
-    {
-     "platz": 4,
-     "mannschaft": "LSV13",
-     "spiele": 7,
-     "siege": 4,
-     "unentschieden": 1,
-     "niederlagen": 2,
-     "einzel": "36:25",
-     "punkte": 9,
      "eigen": false
     },
     {
@@ -474,17 +474,6 @@
     },
     {
      "platz": 8,
-     "mannschaft": "DOEB6",
-     "spiele": 6,
-     "siege": 0,
-     "unentschieden": 2,
-     "niederlagen": 4,
-     "einzel": "17:34",
-     "punkte": 2,
-     "eigen": true
-    },
-    {
-     "platz": 9,
      "mannschaft": "EDEN13",
      "spiele": 7,
      "siege": 1,
@@ -493,6 +482,17 @@
      "einzel": "18:38",
      "punkte": 2,
      "eigen": false
+    },
+    {
+     "platz": 9,
+     "mannschaft": "DOEB6",
+     "spiele": 7,
+     "siege": 0,
+     "unentschieden": 2,
+     "niederlagen": 5,
+     "einzel": "17:41",
+     "punkte": 2,
+     "eigen": true
     }
    ]
   }
