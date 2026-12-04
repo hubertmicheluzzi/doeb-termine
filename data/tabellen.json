@@ -1,6 +1,6 @@
 {
  "format": "doeb-tabellen/1",
- "stand": "2026-12-03T22:47:03Z",
+ "stand": "2026-12-04T00:17:03Z",
  "bewerbe": {
   "v1": {
    "label": "V1",
@@ -275,7 +275,7 @@
    "label": "W1",
    "farbe": "w1",
    "liga": "WTTV, 3. Klasse B",
-   "stand": "2026-12-03",
+   "stand": "2026-12-04",
    "tabelle": [
     {
      "platz": 1,
@@ -312,6 +312,17 @@
     },
     {
      "platz": 4,
+     "mannschaft": "LSV6",
+     "spiele": 8,
+     "siege": 3,
+     "unentschieden": 3,
+     "niederlagen": 2,
+     "einzel": "39:38",
+     "punkte": 9,
+     "eigen": false
+    },
+    {
+     "platz": 5,
      "mannschaft": "SSH2",
      "spiele": 8,
      "siege": 3,
@@ -322,25 +333,14 @@
      "eigen": false
     },
     {
-     "platz": 5,
-     "mannschaft": "LSV6",
-     "spiele": 7,
-     "siege": 3,
-     "unentschieden": 2,
-     "niederlagen": 2,
-     "einzel": "34:33",
-     "punkte": 8,
-     "eigen": false
-    },
-    {
      "platz": 6,
      "mannschaft": "DOEB3",
-     "spiele": 7,
+     "spiele": 8,
      "siege": 3,
-     "unentschieden": 1,
+     "unentschieden": 2,
      "niederlagen": 3,
-     "einzel": "28:28",
-     "punkte": 7,
+     "einzel": "33:33",
+     "punkte": 8,
      "eigen": true
     },
     {
@@ -393,7 +393,7 @@
    "label": "W2",
    "farbe": "w2",
    "liga": "WTTV, Gruppe VIb",
-   "stand": "2026-12-03",
+   "stand": "2026-12-04",
    "tabelle": [
     {
      "platz": 1,
@@ -442,12 +442,12 @@
     {
      "platz": 5,
      "mannschaft": "SKFL21",
-     "spiele": 6,
-     "siege": 3,
+     "spiele": 7,
+     "siege": 4,
      "unentschieden": 0,
      "niederlagen": 3,
-     "einzel": "27:25",
-     "punkte": 6,
+     "einzel": "33:27",
+     "punkte": 8,
      "eigen": false
     },
     {
@@ -464,11 +464,11 @@
     {
      "platz": 7,
      "mannschaft": "GEB2",
-     "spiele": 6,
+     "spiele": 7,
      "siege": 1,
      "unentschieden": 1,
-     "niederlagen": 4,
-     "einzel": "14:32",
+     "niederlagen": 5,
+     "einzel": "16:38",
      "punkte": 3,
      "eigen": false
     },
