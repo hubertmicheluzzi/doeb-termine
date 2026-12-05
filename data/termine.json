@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-04T22:47:02Z",
+ "stand": "2026-12-05T20:47:02Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -418,7 +418,7 @@
      "zeit": "19:00",
      "hinweis": null,
      "bestaetigt": true,
-     "spieler": "Max, Bary, Richi",
+     "spieler": "Richi, Max, Bary",
      "einzel": [
       {
        "nr": "I",
@@ -588,7 +588,7 @@
      "zeit": "19:00",
      "hinweis": null,
      "bestaetigt": false,
-     "spieler": "Max, Bary, Richi",
+     "spieler": "Richi, Max, Bary",
      "einzel": [
       {
        "nr": "I",
@@ -680,11 +680,12 @@
      "status": "upcoming",
      "punkteEigen": null,
      "punkteGegner": null,
-     "datum": "2026-12-11",
+     "datum": "2026-12-18",
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": false,
+     "spieler": "Richi, Max, Bary"
     },
     {
      "durchgang": 2,
