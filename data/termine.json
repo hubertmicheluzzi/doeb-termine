@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-07T16:47:02Z",
+ "stand": "2026-12-07T17:17:02Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -2245,7 +2245,7 @@
      "zeit": "18:00",
      "hinweis": null,
      "bestaetigt": false,
-     "spieler": "Bary, Richi, HM"
+     "spieler": "Bary, Richi"
     },
     {
      "durchgang": 2,
@@ -3578,7 +3578,7 @@
      "zeit": "19:00",
      "hinweis": null,
      "bestaetigt": false,
-     "spieler": "HM"
+     "spieler": "Luke, HM"
     }
    ]
   },
