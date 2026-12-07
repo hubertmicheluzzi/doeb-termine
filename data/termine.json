@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-06T14:17:03Z",
+ "stand": "2026-12-07T16:47:02Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -3577,7 +3577,8 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": false,
+     "spieler": "HM"
     }
    ]
   },
