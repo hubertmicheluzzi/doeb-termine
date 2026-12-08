@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-08T09:50:28Z",
+ "stand": "2026-12-08T10:17:03Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -3213,7 +3213,7 @@
       {
        "nr": "I",
        "art": "Einzel",
-       "spieler": "–",
+       "spieler": "Adi",
        "gegner": "Markus",
        "saetze": "2:3",
        "sieg": false
@@ -3221,7 +3221,7 @@
       {
        "nr": "II",
        "art": "Einzel",
-       "spieler": "–",
+       "spieler": "Joh. I.",
        "gegner": "David",
        "saetze": "1:3",
        "sieg": false
@@ -3237,7 +3237,7 @@
       {
        "nr": "IIIA",
        "art": "Doppel",
-       "spieler": "– / –",
+       "spieler": "Adi / Joh. I.",
        "gegner": "Markus / David",
        "saetze": "1:3",
        "sieg": false
@@ -3245,7 +3245,7 @@
       {
        "nr": "IV",
        "art": "Einzel",
-       "spieler": "–",
+       "spieler": "Joh. I.",
        "gegner": "Markus",
        "saetze": "0:3",
        "sieg": false
@@ -3253,7 +3253,7 @@
       {
        "nr": "V",
        "art": "Einzel",
-       "spieler": "–",
+       "spieler": "Adi",
        "gegner": "Michael",
        "saetze": "0:3",
        "sieg": false
