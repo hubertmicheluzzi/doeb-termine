@@ -1,6 +1,6 @@
 {
  "format": "doeb-spieler/1",
- "stand": "2026-12-04T22:47:04Z",
+ "stand": "2026-12-08T09:50:30Z",
  "bewerbe": {
   "w1": {
    "label": "W1",
@@ -3798,11 +3798,11 @@
    "name": "Cyril",
    "einzel": [
     3,
-    21
+    23
    ],
    "saetze": [
-    21,
-    67
+    23,
+    73
    ],
    "doppel": [
     0,
@@ -3810,9 +3810,35 @@
    ],
    "teams": {
     "cupsenb": 2,
-    "v2": 8
+    "v2": 9
    },
    "spiele": [
+    {
+     "datum": "2026-12-04",
+     "bewerb": "v2",
+     "team": "V2",
+     "runde": "1.10",
+     "nr": "VI",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "David",
+     "gegnerTeam": "LENZ 2",
+     "saetze": "0:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-04",
+     "bewerb": "v2",
+     "team": "V2",
+     "runde": "1.10",
+     "nr": "III",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Michael",
+     "gegnerTeam": "LENZ 2",
+     "saetze": "2:3",
+     "sieg": false
+    },
     {
      "datum": "2026-11-20",
      "bewerb": "cupsenb",

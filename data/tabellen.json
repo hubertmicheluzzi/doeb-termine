@@ -1,12 +1,12 @@
 {
  "format": "doeb-tabellen/1",
- "stand": "2026-12-04T22:47:03Z",
+ "stand": "2026-12-08T09:50:29Z",
  "bewerbe": {
   "v1": {
    "label": "V1",
    "farbe": "v1",
    "liga": "VÖB, 1. Klasse B",
-   "stand": "2026-11-29",
+   "stand": "2026-12-08",
    "tabelle": [
     {
      "platz": 1,
@@ -22,12 +22,12 @@
     {
      "platz": 2,
      "mannschaft": "BTTC 1",
-     "spiele": 9,
-     "siege": 6,
+     "spiele": 10,
+     "siege": 7,
      "unentschieden": 1,
      "niederlagen": 2,
-     "einzel": "47:23",
-     "punkte": 19,
+     "einzel": "53:24",
+     "punkte": 22,
      "eigen": false
     },
     {
@@ -55,12 +55,12 @@
     {
      "platz": 5,
      "mannschaft": "OWA 2",
-     "spiele": 8,
-     "siege": 4,
+     "spiele": 9,
+     "siege": 5,
      "unentschieden": 0,
      "niederlagen": 4,
-     "einzel": "36:38",
-     "punkte": 12,
+     "einzel": "42:39",
+     "punkte": 15,
      "eigen": false
     },
     {
@@ -76,17 +76,28 @@
     },
     {
      "platz": 7,
-     "mannschaft": "BKA 1",
-     "spiele": 8,
+     "mannschaft": "SKH 1",
+     "spiele": 9,
      "siege": 3,
-     "unentschieden": 0,
+     "unentschieden": 1,
      "niederlagen": 5,
-     "einzel": "29:38",
-     "punkte": 9,
+     "einzel": "28:48",
+     "punkte": 10,
      "eigen": false
     },
     {
      "platz": 8,
+     "mannschaft": "BKA 1",
+     "spiele": 9,
+     "siege": 3,
+     "unentschieden": 0,
+     "niederlagen": 6,
+     "einzel": "32:44",
+     "punkte": 9,
+     "eigen": false
+    },
+    {
+     "platz": 9,
      "mannschaft": "LAND 1",
      "spiele": 9,
      "siege": 2,
@@ -97,35 +108,24 @@
      "eigen": false
     },
     {
-     "platz": 9,
-     "mannschaft": "SKH 1",
-     "spiele": 8,
-     "siege": 2,
-     "unentschieden": 1,
-     "niederlagen": 5,
-     "einzel": "22:45",
-     "punkte": 7,
-     "eigen": false
-    },
-    {
      "platz": 10,
      "mannschaft": "FJB 2",
-     "spiele": 8,
+     "spiele": 9,
      "siege": 2,
      "unentschieden": 0,
-     "niederlagen": 6,
-     "einzel": "25:39",
+     "niederlagen": 7,
+     "einzel": "26:45",
      "punkte": 6,
      "eigen": false
     },
     {
      "platz": 11,
      "mannschaft": "ORF 1",
-     "spiele": 8,
+     "spiele": 9,
      "siege": 1,
      "unentschieden": 2,
-     "niederlagen": 5,
-     "einzel": "27:44",
+     "niederlagen": 6,
+     "einzel": "28:50",
      "punkte": 5,
      "eigen": false
     }
@@ -135,21 +135,32 @@
    "label": "V2",
    "farbe": "v2",
    "liga": "VÖB, 4. Klasse",
-   "stand": "2026-11-29",
+   "stand": "2026-12-08",
    "tabelle": [
     {
      "platz": 1,
      "mannschaft": "LENZ 2",
-     "spiele": 9,
-     "siege": 8,
+     "spiele": 10,
+     "siege": 9,
      "unentschieden": 1,
      "niederlagen": 0,
-     "einzel": "55:19",
-     "punkte": 25,
+     "einzel": "62:19",
+     "punkte": 28,
      "eigen": false
     },
     {
      "platz": 2,
+     "mannschaft": "OLY 4",
+     "spiele": 10,
+     "siege": 7,
+     "unentschieden": 0,
+     "niederlagen": 3,
+     "einzel": "49:30",
+     "punkte": 21,
+     "eigen": false
+    },
+    {
+     "platz": 3,
      "mannschaft": "KÖST 1",
      "spiele": 10,
      "siege": 6,
@@ -157,17 +168,6 @@
      "niederlagen": 2,
      "einzel": "49:34",
      "punkte": 20,
-     "eigen": false
-    },
-    {
-     "platz": 3,
-     "mannschaft": "OLY 4",
-     "spiele": 9,
-     "siege": 6,
-     "unentschieden": 0,
-     "niederlagen": 3,
-     "einzel": "42:30",
-     "punkte": 18,
      "eigen": false
     },
     {
@@ -228,11 +228,11 @@
     {
      "platz": 9,
      "mannschaft": "DÖB 2",
-     "spiele": 9,
+     "spiele": 10,
      "siege": 3,
      "unentschieden": 2,
-     "niederlagen": 4,
-     "einzel": "38:43",
+     "niederlagen": 5,
+     "einzel": "38:50",
      "punkte": 11,
      "eigen": true
     },
@@ -261,11 +261,11 @@
     {
      "platz": 12,
      "mannschaft": "LAND 2",
-     "spiele": 9,
+     "spiele": 10,
      "siege": 1,
      "unentschieden": 1,
-     "niederlagen": 7,
-     "einzel": "24:52",
+     "niederlagen": 8,
+     "einzel": "24:59",
      "punkte": 4,
      "eigen": false
     }
