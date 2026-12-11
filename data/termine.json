@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-11T22:17:02Z",
+ "stand": "2026-12-11T22:47:03Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -1416,7 +1416,81 @@
      "zeit": "19:00",
      "hinweis": null,
      "bestaetigt": false,
-     "spieler": "Maxime, Thierry, Cyril"
+     "spieler": "Maxime, Thierry, Cyril",
+     "einzel": [
+      {
+       "nr": "I",
+       "art": "Einzel",
+       "spieler": "–",
+       "gegner": "Gerald",
+       "saetze": "2:3",
+       "sieg": false
+      },
+      {
+       "nr": "II",
+       "art": "Einzel",
+       "spieler": "Cyril",
+       "gegner": "Patrick",
+       "saetze": "0:3",
+       "sieg": false
+      },
+      {
+       "nr": "III",
+       "art": "Einzel",
+       "spieler": "Thierry",
+       "gegner": "Manfred",
+       "saetze": "3:0",
+       "sieg": true
+      },
+      {
+       "nr": "IIIA",
+       "art": "Doppel",
+       "spieler": "– / Thierry",
+       "gegner": "Patrick / Gerald",
+       "saetze": "1:3",
+       "sieg": false
+      },
+      {
+       "nr": "IV",
+       "art": "Einzel",
+       "spieler": "Cyril",
+       "gegner": "Gerald",
+       "saetze": "1:3",
+       "sieg": false
+      },
+      {
+       "nr": "V",
+       "art": "Einzel",
+       "spieler": "–",
+       "gegner": "Manfred",
+       "saetze": "3:0",
+       "sieg": true
+      },
+      {
+       "nr": "VI",
+       "art": "Einzel",
+       "spieler": "Thierry",
+       "gegner": "Patrick",
+       "saetze": "0:3",
+       "sieg": false
+      },
+      {
+       "nr": "VII",
+       "art": "Einzel",
+       "spieler": "Cyril",
+       "gegner": "Manfred",
+       "saetze": "3:2",
+       "sieg": true
+      },
+      {
+       "nr": "VIII",
+       "art": "Einzel",
+       "spieler": "Thierry",
+       "gegner": "Gerald",
+       "saetze": "0:3",
+       "sieg": false
+      }
+     ]
     },
     {
      "durchgang": 2,

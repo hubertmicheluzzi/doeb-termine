@@ -1,6 +1,6 @@
 {
  "format": "doeb-spieler/1",
- "stand": "2026-12-08T10:17:04Z",
+ "stand": "2026-12-11T22:47:04Z",
  "bewerbe": {
   "w1": {
    "label": "W1",
@@ -3637,250 +3637,14 @@
    ]
   },
   {
-   "name": "Luke",
-   "einzel": [
-    2,
-    4
-   ],
-   "saetze": [
-    11,
-    14
-   ],
-   "doppel": [
-    2,
-    2
-   ],
-   "teams": {
-    "cupc": 2,
-    "v1": 1
-   },
-   "spiele": [
-    {
-     "datum": "2026-11-18",
-     "bewerb": "cupc",
-     "team": "WCupC",
-     "runde": "1.3",
-     "nr": "7",
-     "art": "Doppel",
-     "partner": "Carsten",
-     "gegner": "Thilo / Hannes",
-     "gegnerTeam": "SGPF1",
-     "saetze": "3:1",
-     "sieg": true
-    },
-    {
-     "datum": "2026-11-18",
-     "bewerb": "cupc",
-     "team": "WCupC",
-     "runde": "1.3",
-     "nr": "6",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Thilo",
-     "gegnerTeam": "SGPF1",
-     "saetze": "3:2",
-     "sieg": true
-    },
-    {
-     "datum": "2026-11-18",
-     "bewerb": "cupc",
-     "team": "WCupC",
-     "runde": "1.3",
-     "nr": "4",
-     "art": "Doppel",
-     "partner": "HM",
-     "gegner": "Thilo / Andreas",
-     "gegnerTeam": "SGPF1",
-     "saetze": "3:2",
-     "sieg": true
-    },
-    {
-     "datum": "2026-11-18",
-     "bewerb": "cupc",
-     "team": "WCupC",
-     "runde": "1.3",
-     "nr": "2",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Hannes",
-     "gegnerTeam": "SGPF1",
-     "saetze": "2:3",
-     "sieg": false
-    },
-    {
-     "datum": "2026-10-15",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.5",
-     "nr": "VIII",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Michael",
-     "gegnerTeam": "ORF 1",
-     "saetze": "1:3",
-     "sieg": false
-    },
-    {
-     "datum": "2026-10-15",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.5",
-     "nr": "IV",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Mohsen",
-     "gegnerTeam": "ORF 1",
-     "saetze": "2:3",
-     "sieg": false
-    },
-    {
-     "datum": "2026-10-15",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.5",
-     "nr": "IIIA",
-     "art": "Doppel",
-     "partner": "Gidi",
-     "gegner": "Mohsen / Michael",
-     "gegnerTeam": "ORF 1",
-     "saetze": "1:3",
-     "sieg": false
-    },
-    {
-     "datum": "2026-10-15",
-     "bewerb": "v1",
-     "team": "V1",
-     "runde": "1.5",
-     "nr": "I",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Mahmoud",
-     "gegnerTeam": "ORF 1",
-     "saetze": "3:0",
-     "sieg": true
-    },
-    {
-     "datum": "2026-09-16",
-     "bewerb": "cupc",
-     "team": "WCupC",
-     "runde": "1.1",
-     "nr": "4",
-     "art": "Doppel",
-     "partner": "HM",
-     "gegner": "Marian / Michael",
-     "gegnerTeam": "LSV2",
-     "saetze": "1:3",
-     "sieg": false
-    },
-    {
-     "datum": "2026-09-16",
-     "bewerb": "cupc",
-     "team": "WCupC",
-     "runde": "1.1",
-     "nr": "3",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Marian",
-     "gegnerTeam": "LSV2",
-     "saetze": "0:3",
-     "sieg": false
-    }
-   ]
-  },
-  {
-   "name": "Carsten",
-   "einzel": [
-    2,
-    2
-   ],
-   "saetze": [
-    9,
-    6
-   ],
-   "doppel": [
-    1,
-    0
-   ],
-   "teams": {
-    "cupc": 3
-   },
-   "spiele": [
-    {
-     "datum": "2026-11-18",
-     "bewerb": "cupc",
-     "team": "WCupC",
-     "runde": "1.3",
-     "nr": "7",
-     "art": "Doppel",
-     "partner": "Luke",
-     "gegner": "Thilo / Hannes",
-     "gegnerTeam": "SGPF1",
-     "saetze": "3:1",
-     "sieg": true
-    },
-    {
-     "datum": "2026-11-18",
-     "bewerb": "cupc",
-     "team": "WCupC",
-     "runde": "1.3",
-     "nr": "5",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Hannes",
-     "gegnerTeam": "SGPF1",
-     "saetze": "2:3",
-     "sieg": false
-    },
-    {
-     "datum": "2026-11-18",
-     "bewerb": "cupc",
-     "team": "WCupC",
-     "runde": "1.3",
-     "nr": "1",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Thilo",
-     "gegnerTeam": "SGPF1",
-     "saetze": "1:3",
-     "sieg": false
-    },
-    {
-     "datum": "2026-10-14",
-     "bewerb": "cupc",
-     "team": "WCupC",
-     "runde": "1.2",
-     "nr": "1",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Eli",
-     "gegnerTeam": "HAK1",
-     "saetze": "3:0",
-     "sieg": true
-    },
-    {
-     "datum": "2026-09-16",
-     "bewerb": "cupc",
-     "team": "WCupC",
-     "runde": "1.1",
-     "nr": "1",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Michael",
-     "gegnerTeam": "LSV2",
-     "saetze": "3:0",
-     "sieg": true
-    }
-   ]
-  },
-  {
    "name": "Cyril",
    "einzel": [
-    3,
-    23
+    4,
+    25
    ],
    "saetze": [
-    23,
-    73
+    27,
+    81
    ],
    "doppel": [
     0,
@@ -3888,9 +3652,49 @@
    ],
    "teams": {
     "cupsenb": 2,
-    "v2": 9
+    "v2": 9,
+    "w2": 1
    },
    "spiele": [
+    {
+     "datum": "2026-12-11",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.9",
+     "nr": "VII",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Manfred",
+     "gegnerTeam": "TYR1",
+     "saetze": "3:2",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-11",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.9",
+     "nr": "IV",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Gerald",
+     "gegnerTeam": "TYR1",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-11",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.9",
+     "nr": "II",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Patrick",
+     "gegnerTeam": "TYR1",
+     "saetze": "0:3",
+     "sieg": false
+    },
     {
      "datum": "2026-12-04",
      "bewerb": "v2",
@@ -4297,6 +4101,242 @@
    ]
   },
   {
+   "name": "Luke",
+   "einzel": [
+    2,
+    4
+   ],
+   "saetze": [
+    11,
+    14
+   ],
+   "doppel": [
+    2,
+    2
+   ],
+   "teams": {
+    "cupc": 2,
+    "v1": 1
+   },
+   "spiele": [
+    {
+     "datum": "2026-11-18",
+     "bewerb": "cupc",
+     "team": "WCupC",
+     "runde": "1.3",
+     "nr": "7",
+     "art": "Doppel",
+     "partner": "Carsten",
+     "gegner": "Thilo / Hannes",
+     "gegnerTeam": "SGPF1",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-11-18",
+     "bewerb": "cupc",
+     "team": "WCupC",
+     "runde": "1.3",
+     "nr": "6",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Thilo",
+     "gegnerTeam": "SGPF1",
+     "saetze": "3:2",
+     "sieg": true
+    },
+    {
+     "datum": "2026-11-18",
+     "bewerb": "cupc",
+     "team": "WCupC",
+     "runde": "1.3",
+     "nr": "4",
+     "art": "Doppel",
+     "partner": "HM",
+     "gegner": "Thilo / Andreas",
+     "gegnerTeam": "SGPF1",
+     "saetze": "3:2",
+     "sieg": true
+    },
+    {
+     "datum": "2026-11-18",
+     "bewerb": "cupc",
+     "team": "WCupC",
+     "runde": "1.3",
+     "nr": "2",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Hannes",
+     "gegnerTeam": "SGPF1",
+     "saetze": "2:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-10-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.5",
+     "nr": "VIII",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Michael",
+     "gegnerTeam": "ORF 1",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-10-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.5",
+     "nr": "IV",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Mohsen",
+     "gegnerTeam": "ORF 1",
+     "saetze": "2:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-10-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.5",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "Gidi",
+     "gegner": "Mohsen / Michael",
+     "gegnerTeam": "ORF 1",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-10-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.5",
+     "nr": "I",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Mahmoud",
+     "gegnerTeam": "ORF 1",
+     "saetze": "3:0",
+     "sieg": true
+    },
+    {
+     "datum": "2026-09-16",
+     "bewerb": "cupc",
+     "team": "WCupC",
+     "runde": "1.1",
+     "nr": "4",
+     "art": "Doppel",
+     "partner": "HM",
+     "gegner": "Marian / Michael",
+     "gegnerTeam": "LSV2",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-09-16",
+     "bewerb": "cupc",
+     "team": "WCupC",
+     "runde": "1.1",
+     "nr": "3",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Marian",
+     "gegnerTeam": "LSV2",
+     "saetze": "0:3",
+     "sieg": false
+    }
+   ]
+  },
+  {
+   "name": "Carsten",
+   "einzel": [
+    2,
+    2
+   ],
+   "saetze": [
+    9,
+    6
+   ],
+   "doppel": [
+    1,
+    0
+   ],
+   "teams": {
+    "cupc": 3
+   },
+   "spiele": [
+    {
+     "datum": "2026-11-18",
+     "bewerb": "cupc",
+     "team": "WCupC",
+     "runde": "1.3",
+     "nr": "7",
+     "art": "Doppel",
+     "partner": "Luke",
+     "gegner": "Thilo / Hannes",
+     "gegnerTeam": "SGPF1",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-11-18",
+     "bewerb": "cupc",
+     "team": "WCupC",
+     "runde": "1.3",
+     "nr": "5",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Hannes",
+     "gegnerTeam": "SGPF1",
+     "saetze": "2:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-11-18",
+     "bewerb": "cupc",
+     "team": "WCupC",
+     "runde": "1.3",
+     "nr": "1",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Thilo",
+     "gegnerTeam": "SGPF1",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-10-14",
+     "bewerb": "cupc",
+     "team": "WCupC",
+     "runde": "1.2",
+     "nr": "1",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Eli",
+     "gegnerTeam": "HAK1",
+     "saetze": "3:0",
+     "sieg": true
+    },
+    {
+     "datum": "2026-09-16",
+     "bewerb": "cupc",
+     "team": "WCupC",
+     "runde": "1.1",
+     "nr": "1",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Michael",
+     "gegnerTeam": "LSV2",
+     "saetze": "3:0",
+     "sieg": true
+    }
+   ]
+  },
+  {
    "name": "Fabi",
    "einzel": [
     3,
@@ -4352,6 +4392,117 @@
      "gegnerTeam": "LAND 2",
      "saetze": "3:2",
      "sieg": true
+    }
+   ]
+  },
+  {
+   "name": "Thierry",
+   "einzel": [
+    2,
+    3
+   ],
+   "saetze": [
+    6,
+    11
+   ],
+   "doppel": [
+    0,
+    2
+   ],
+   "teams": {
+    "w2": 2
+   },
+   "spiele": [
+    {
+     "datum": "2026-12-11",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.9",
+     "nr": "VIII",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Gerald",
+     "gegnerTeam": "TYR1",
+     "saetze": "0:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-11",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.9",
+     "nr": "VI",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Patrick",
+     "gegnerTeam": "TYR1",
+     "saetze": "0:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-11",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.9",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "–",
+     "gegner": "Patrick / Gerald",
+     "gegnerTeam": "TYR1",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-11",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.9",
+     "nr": "III",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Manfred",
+     "gegnerTeam": "TYR1",
+     "saetze": "3:0",
+     "sieg": true
+    },
+    {
+     "datum": "2026-11-26",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.7",
+     "nr": "VI",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Jöran",
+     "gegnerTeam": "SGPF13",
+     "saetze": "3:2",
+     "sieg": true
+    },
+    {
+     "datum": "2026-11-26",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.7",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "Thom",
+     "gegner": "Rene / Jöran",
+     "gegnerTeam": "SGPF13",
+     "saetze": "0:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-11-26",
+     "bewerb": "w2",
+     "team": "W2",
+     "runde": "1.7",
+     "nr": "III",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Branko",
+     "gegnerTeam": "SGPF13",
+     "saetze": "0:3",
+     "sieg": false
     }
    ]
   },
@@ -4422,65 +4573,6 @@
      "partner": null,
      "gegner": "Mohsen",
      "gegnerTeam": "ORF 1",
-     "saetze": "0:3",
-     "sieg": false
-    }
-   ]
-  },
-  {
-   "name": "Thierry",
-   "einzel": [
-    1,
-    1
-   ],
-   "saetze": [
-    3,
-    5
-   ],
-   "doppel": [
-    0,
-    1
-   ],
-   "teams": {
-    "w2": 1
-   },
-   "spiele": [
-    {
-     "datum": "2026-11-26",
-     "bewerb": "w2",
-     "team": "W2",
-     "runde": "1.7",
-     "nr": "VI",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Jöran",
-     "gegnerTeam": "SGPF13",
-     "saetze": "3:2",
-     "sieg": true
-    },
-    {
-     "datum": "2026-11-26",
-     "bewerb": "w2",
-     "team": "W2",
-     "runde": "1.7",
-     "nr": "IIIA",
-     "art": "Doppel",
-     "partner": "Thom",
-     "gegner": "Rene / Jöran",
-     "gegnerTeam": "SGPF13",
-     "saetze": "0:3",
-     "sieg": false
-    },
-    {
-     "datum": "2026-11-26",
-     "bewerb": "w2",
-     "team": "W2",
-     "runde": "1.7",
-     "nr": "III",
-     "art": "Einzel",
-     "partner": null,
-     "gegner": "Branko",
-     "gegnerTeam": "SGPF13",
      "saetze": "0:3",
      "sieg": false
     }
