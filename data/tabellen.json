@@ -1,6 +1,6 @@
 {
  "format": "doeb-tabellen/1",
- "stand": "2026-12-11T21:47:03Z",
+ "stand": "2026-12-11T22:17:03Z",
  "bewerbe": {
   "v1": {
    "label": "V1",
@@ -408,23 +408,23 @@
     },
     {
      "platz": 2,
+     "mannschaft": "TYR1",
+     "spiele": 8,
+     "siege": 6,
+     "unentschieden": 1,
+     "niederlagen": 1,
+     "einzel": "44:28",
+     "punkte": 13,
+     "eigen": false
+    },
+    {
+     "platz": 3,
      "mannschaft": "LSV13",
      "spiele": 8,
      "siege": 5,
      "unentschieden": 1,
      "niederlagen": 2,
      "einzel": "43:25",
-     "punkte": 11,
-     "eigen": false
-    },
-    {
-     "platz": 3,
-     "mannschaft": "TYR1",
-     "spiele": 7,
-     "siege": 5,
-     "unentschieden": 1,
-     "niederlagen": 1,
-     "einzel": "38:25",
      "punkte": 11,
      "eigen": false
     },
@@ -486,11 +486,11 @@
     {
      "platz": 9,
      "mannschaft": "DOEB6",
-     "spiele": 7,
+     "spiele": 8,
      "siege": 0,
      "unentschieden": 2,
-     "niederlagen": 5,
-     "einzel": "17:41",
+     "niederlagen": 6,
+     "einzel": "20:47",
      "punkte": 2,
      "eigen": true
     }
