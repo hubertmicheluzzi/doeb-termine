@@ -1,6 +1,6 @@
 {
  "format": "doeb-tabellen/1",
- "stand": "2026-12-12T07:17:03Z",
+ "stand": "2026-12-13T07:47:03Z",
  "bewerbe": {
   "v1": {
    "label": "V1",
@@ -393,7 +393,7 @@
    "label": "W2",
    "farbe": "w2",
    "liga": "WTTV, Gruppe VIb",
-   "stand": "2026-12-11",
+   "stand": "2026-12-13",
    "tabelle": [
     {
      "platz": 1,
@@ -452,6 +452,17 @@
     },
     {
      "platz": 6,
+     "mannschaft": "GEB2",
+     "spiele": 8,
+     "siege": 2,
+     "unentschieden": 1,
+     "niederlagen": 5,
+     "einzel": "22:39",
+     "punkte": 5,
+     "eigen": false
+    },
+    {
+     "platz": 7,
      "mannschaft": "OLYM9",
      "spiele": 7,
      "siege": 1,
@@ -462,24 +473,13 @@
      "eigen": false
     },
     {
-     "platz": 7,
-     "mannschaft": "GEB2",
-     "spiele": 7,
-     "siege": 1,
-     "unentschieden": 1,
-     "niederlagen": 5,
-     "einzel": "16:38",
-     "punkte": 3,
-     "eigen": false
-    },
-    {
      "platz": 8,
      "mannschaft": "EDEN13",
-     "spiele": 7,
+     "spiele": 8,
      "siege": 1,
      "unentschieden": 0,
-     "niederlagen": 6,
-     "einzel": "18:38",
+     "niederlagen": 7,
+     "einzel": "19:44",
      "punkte": 2,
      "eigen": false
     },
