@@ -1,12 +1,12 @@
 {
  "format": "doeb-tabellen/1",
- "stand": "2026-12-13T07:47:03Z",
+ "stand": "2026-12-15T23:34:20Z",
  "bewerbe": {
   "v1": {
    "label": "V1",
    "farbe": "v1",
    "liga": "VÖB, 1. Klasse B",
-   "stand": "2026-12-08",
+   "stand": "2026-12-16",
    "tabelle": [
     {
      "platz": 1,
@@ -55,12 +55,12 @@
     {
      "platz": 5,
      "mannschaft": "OWA 2",
-     "spiele": 9,
-     "siege": 5,
+     "spiele": 10,
+     "siege": 6,
      "unentschieden": 0,
      "niederlagen": 4,
-     "einzel": "42:39",
-     "punkte": 15,
+     "einzel": "49:39",
+     "punkte": 18,
      "eigen": false
     },
     {
@@ -88,11 +88,11 @@
     {
      "platz": 8,
      "mannschaft": "BKA 1",
-     "spiele": 9,
+     "spiele": 10,
      "siege": 3,
      "unentschieden": 0,
-     "niederlagen": 6,
-     "einzel": "32:44",
+     "niederlagen": 7,
+     "einzel": "32:51",
      "punkte": 9,
      "eigen": false
     },
