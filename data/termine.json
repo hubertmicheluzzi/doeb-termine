@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-12T06:47:03Z",
+ "stand": "2026-12-15T23:47:02Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -2311,15 +2311,15 @@
      "runde": 11,
      "ha": "H",
      "gegner": "WN 1",
-     "status": "upcoming",
-     "punkteEigen": null,
-     "punkteGegner": null,
-     "datum": "2027-12-31",
+     "status": "past",
+     "punkteEigen": 6,
+     "punkteGegner": 2,
+     "datum": "2027-12-15",
      "datumGenau": true,
      "zeit": "18:00",
      "hinweis": null,
      "bestaetigt": false,
-     "spieler": "Bary, Georg, HM"
+     "spieler": "Bary, Georg, Richi, HM"
     },
     {
      "durchgang": 2,
