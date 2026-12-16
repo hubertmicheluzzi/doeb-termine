@@ -1,6 +1,6 @@
 {
  "format": "doeb-spieler/1",
- "stand": "2026-12-11T22:47:04Z",
+ "stand": "2026-12-16T00:00:10Z",
  "bewerbe": {
   "w1": {
    "label": "W1",
@@ -31,22 +31,48 @@
   {
    "name": "Bary",
    "einzel": [
-    27,
+    29,
     12
    ],
    "saetze": [
-    93,
-    60
+    99,
+    63
    ],
    "doppel": [
     0,
     0
    ],
    "teams": {
-    "v1": 8,
+    "v1": 9,
     "w1": 8
    },
    "spiele": [
+    {
+     "datum": "2026-12-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.11",
+     "nr": "IV",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Chiril",
+     "gegnerTeam": "WN 1",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.11",
+     "nr": "I",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Simon",
+     "gegnerTeam": "WN 1",
+     "saetze": "3:2",
+     "sieg": true
+    },
     {
      "datum": "2026-12-03",
      "bewerb": "w1",
@@ -1669,21 +1695,47 @@
    "name": "Richi",
    "einzel": [
     17,
-    10
+    12
    ],
    "saetze": [
     65,
-    51
+    57
    ],
    "doppel": [
     2,
     8
    ],
    "teams": {
-    "v1": 4,
+    "v1": 5,
     "w1": 8
    },
    "spiele": [
+    {
+     "datum": "2026-12-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.11",
+     "nr": "VI",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Gerd",
+     "gegnerTeam": "WN 1",
+     "saetze": "0:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.11",
+     "nr": "II",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Chiril",
+     "gegnerTeam": "WN 1",
+     "saetze": "0:3",
+     "sieg": false
+    },
     {
      "datum": "2026-12-03",
      "bewerb": "w1",
@@ -2170,21 +2222,73 @@
   {
    "name": "Georg",
    "einzel": [
-    11,
+    14,
     0
    ],
    "saetze": [
-    33,
-    4
+    42,
+    7
    ],
    "doppel": [
-    3,
+    4,
     1
    ],
    "teams": {
-    "v1": 4
+    "v1": 5
    },
    "spiele": [
+    {
+     "datum": "2026-12-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.11",
+     "nr": "VII",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Chiril",
+     "gegnerTeam": "WN 1",
+     "saetze": "3:2",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.11",
+     "nr": "V",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Simon",
+     "gegnerTeam": "WN 1",
+     "saetze": "3:0",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.11",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "HM",
+     "gegner": "Simon / Chiril",
+     "gegnerTeam": "WN 1",
+     "saetze": "3:2",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.11",
+     "nr": "III",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Gerd",
+     "gegnerTeam": "WN 1",
+     "saetze": "3:1",
+     "sieg": true
+    },
     {
      "datum": "2026-11-23",
      "bewerb": "v1",
@@ -2393,15 +2497,28 @@
     30
    ],
    "doppel": [
-    6,
+    7,
     4
    ],
    "teams": {
     "cupc": 3,
     "cupsenb": 2,
-    "v1": 5
+    "v1": 6
    },
    "spiele": [
+    {
+     "datum": "2026-12-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.11",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "Georg",
+     "gegner": "Simon / Chiril",
+     "gegnerTeam": "WN 1",
+     "saetze": "3:2",
+     "sieg": true
+    },
     {
      "datum": "2026-11-20",
      "bewerb": "cupsenb",
@@ -5080,17 +5197,28 @@
   {
    "paar": "Georg / HM",
    "bilanz": [
-    3,
+    4,
     0
    ],
    "saetze": [
-    9,
-    4
+    12,
+    6
    ],
    "teams": {
-    "v1": 3
+    "v1": 4
    },
    "spiele": [
+    {
+     "datum": "2026-12-15",
+     "bewerb": "v1",
+     "team": "V1",
+     "runde": "1.11",
+     "nr": "IIIA",
+     "gegner": "Simon / Chiril",
+     "gegnerTeam": "WN 1",
+     "saetze": "3:2",
+     "sieg": true
+    },
     {
      "datum": "2026-11-19",
      "bewerb": "v1",

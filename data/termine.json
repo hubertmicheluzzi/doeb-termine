@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-15T23:47:02Z",
+ "stand": "2026-12-16T00:00:09Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -2314,12 +2314,78 @@
      "status": "past",
      "punkteEigen": 6,
      "punkteGegner": 2,
-     "datum": "2027-12-15",
+     "datum": "2026-12-15",
      "datumGenau": true,
      "zeit": "18:00",
      "hinweis": null,
      "bestaetigt": false,
-     "spieler": "Bary, Georg, Richi, HM"
+     "spieler": "Bary, Georg, Richi, HM",
+     "einzel": [
+      {
+       "nr": "I",
+       "art": "Einzel",
+       "spieler": "Bary",
+       "gegner": "Simon",
+       "saetze": "3:2",
+       "sieg": true
+      },
+      {
+       "nr": "II",
+       "art": "Einzel",
+       "spieler": "Richi",
+       "gegner": "Chiril",
+       "saetze": "0:3",
+       "sieg": false
+      },
+      {
+       "nr": "III",
+       "art": "Einzel",
+       "spieler": "Georg",
+       "gegner": "Gerd",
+       "saetze": "3:1",
+       "sieg": true
+      },
+      {
+       "nr": "IIIA",
+       "art": "Doppel",
+       "spieler": "Georg / HM",
+       "gegner": "Simon / Chiril",
+       "saetze": "3:2",
+       "sieg": true
+      },
+      {
+       "nr": "IV",
+       "art": "Einzel",
+       "spieler": "Bary",
+       "gegner": "Chiril",
+       "saetze": "3:1",
+       "sieg": true
+      },
+      {
+       "nr": "V",
+       "art": "Einzel",
+       "spieler": "Georg",
+       "gegner": "Simon",
+       "saetze": "3:0",
+       "sieg": true
+      },
+      {
+       "nr": "VI",
+       "art": "Einzel",
+       "spieler": "Richi",
+       "gegner": "Gerd",
+       "saetze": "0:3",
+       "sieg": false
+      },
+      {
+       "nr": "VII",
+       "art": "Einzel",
+       "spieler": "Georg",
+       "gegner": "Chiril",
+       "saetze": "3:2",
+       "sieg": true
+      }
+     ]
     },
     {
      "durchgang": 2,
