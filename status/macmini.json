@@ -1,11 +1,11 @@
 {
  "format": "tt-ana-status/1",
  "geraet": "macmini",
- "zeit": "2026-12-16T03:05:01Z",
+ "zeit": "2026-12-16T03:35:01Z",
  "bereiche": {
   "hardware": "gruen",
   "internet": "gruen",
-  "nextcloud": "gelb",
+  "nextcloud": "gruen",
   "backup": "gruen",
   "abgleich": "gruen"
  }
