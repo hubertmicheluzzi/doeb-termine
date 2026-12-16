@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-16T00:00:09Z",
+ "stand": "2026-12-16T00:25:45Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -3413,15 +3413,97 @@
      "runde": 11,
      "ha": "A",
      "gegner": "HG I 3",
-     "status": "upcoming",
-     "punkteEigen": null,
-     "punkteGegner": null,
+     "status": "past",
+     "punkteEigen": 4,
+     "punkteGegner": 6,
      "datum": "2026-12-09",
      "datumGenau": true,
      "zeit": "18:00",
      "hinweis": null,
-     "bestaetigt": false,
-     "spieler": "Fabi, Cyril, Adi"
+     "bestaetigt": true,
+     "spieler": "Fabi, Cyril, Adi",
+     "einzel": [
+      {
+       "nr": "I",
+       "art": "Einzel",
+       "spieler": "Cyril",
+       "gegner": "Sonita",
+       "saetze": "0:3",
+       "sieg": false
+      },
+      {
+       "nr": "II",
+       "art": "Einzel",
+       "spieler": "Fabi",
+       "gegner": "Wilhelm",
+       "saetze": "3:1",
+       "sieg": true
+      },
+      {
+       "nr": "III",
+       "art": "Einzel",
+       "spieler": "Adi",
+       "gegner": "Moritz",
+       "saetze": "3:2",
+       "sieg": true
+      },
+      {
+       "nr": "IIIA",
+       "art": "Doppel",
+       "spieler": "Cyril / Adi",
+       "gegner": "Wilhelm / Moritz",
+       "saetze": "1:3",
+       "sieg": false
+      },
+      {
+       "nr": "IV",
+       "art": "Einzel",
+       "spieler": "Fabi",
+       "gegner": "Sonita",
+       "saetze": "0:3",
+       "sieg": false
+      },
+      {
+       "nr": "V",
+       "art": "Einzel",
+       "spieler": "Cyril",
+       "gegner": "Moritz",
+       "saetze": "1:3",
+       "sieg": false
+      },
+      {
+       "nr": "VI",
+       "art": "Einzel",
+       "spieler": "Adi",
+       "gegner": "Wilhelm",
+       "saetze": "2:3",
+       "sieg": false
+      },
+      {
+       "nr": "VII",
+       "art": "Einzel",
+       "spieler": "Fabi",
+       "gegner": "Moritz",
+       "saetze": "3:2",
+       "sieg": true
+      },
+      {
+       "nr": "VIII",
+       "art": "Einzel",
+       "spieler": "Adi",
+       "gegner": "Sonita",
+       "saetze": "3:2",
+       "sieg": true
+      },
+      {
+       "nr": "IX",
+       "art": "Einzel",
+       "spieler": "Cyril",
+       "gegner": "Wilhelm",
+       "saetze": "2:3",
+       "sieg": false
+      }
+     ]
     },
     {
      "durchgang": 2,
