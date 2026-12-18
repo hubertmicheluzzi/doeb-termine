@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-16T14:53:17Z",
+ "stand": "2026-12-18T10:17:02Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -1504,7 +1504,8 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": false,
+     "spieler": "Thierry, Thom"
     },
     {
      "durchgang": 2,
@@ -1518,7 +1519,8 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": false,
+     "spieler": "Norbert, Thom"
     },
     {
      "durchgang": 2,
@@ -1532,7 +1534,8 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": false,
+     "spieler": "Thierry, Thom"
     },
     {
      "durchgang": 2,
@@ -1546,7 +1549,8 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": false,
+     "spieler": "Norbert, Thom"
     },
     {
      "durchgang": 2,
@@ -1560,7 +1564,8 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": false,
+     "spieler": "Thierry, Thom"
     },
     {
      "durchgang": 2,
@@ -1574,7 +1579,8 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": false,
+     "spieler": "Thierry, Thom"
     },
     {
      "durchgang": 2,
@@ -1588,7 +1594,8 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": false,
+     "spieler": "Thierry, Thom"
     },
     {
      "durchgang": 2,
@@ -1602,7 +1609,8 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false
+     "bestaetigt": false,
+     "spieler": "Thierry, Thom"
     }
    ]
   },
