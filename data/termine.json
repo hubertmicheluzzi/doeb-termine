@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-19T15:17:03Z",
+ "stand": "2026-12-19T15:47:02Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -3948,7 +3948,57 @@
      "zeit": "19:00",
      "hinweis": null,
      "bestaetigt": false,
-     "spieler": "Luke, HM"
+     "spieler": "Luke, HM",
+     "einzel": [
+      {
+       "nr": "1",
+       "art": "Einzel",
+       "spieler": "Luke",
+       "gegner": "Andreas",
+       "saetze": "3:1",
+       "sieg": true
+      },
+      {
+       "nr": "2",
+       "art": "Einzel",
+       "spieler": "HM",
+       "gegner": "Lukas",
+       "saetze": "2:3",
+       "sieg": false
+      },
+      {
+       "nr": "3",
+       "art": "Einzel",
+       "spieler": "",
+       "gegner": "Siegfried",
+       "saetze": "0:3",
+       "sieg": false
+      },
+      {
+       "nr": "4",
+       "art": "Doppel",
+       "spieler": "",
+       "gegner": "Siegfried / Andreas",
+       "saetze": "0:3",
+       "sieg": false
+      },
+      {
+       "nr": "5",
+       "art": "Einzel",
+       "spieler": "Luke",
+       "gegner": "Lukas",
+       "saetze": "2:3",
+       "sieg": false
+      },
+      {
+       "nr": "6",
+       "art": "Einzel",
+       "spieler": "HM",
+       "gegner": "Andreas",
+       "saetze": "3:1",
+       "sieg": true
+      }
+     ]
     }
    ]
   },
