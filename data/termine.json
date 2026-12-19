@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-19T12:47:03Z",
+ "stand": "2026-12-19T15:17:03Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -3940,9 +3940,9 @@
      "runde": 4,
      "ha": "H",
      "gegner": "LSV1",
-     "status": "upcoming",
-     "punkteEigen": null,
-     "punkteGegner": null,
+     "status": "past",
+     "punkteEigen": 2,
+     "punkteGegner": 4,
      "datum": "2026-12-18",
      "datumGenau": true,
      "zeit": "19:00",
