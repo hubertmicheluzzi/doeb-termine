@@ -1,6 +1,6 @@
 {
  "format": "doeb-tabellen/1",
- "stand": "2026-12-16T18:17:03Z",
+ "stand": "2026-12-19T12:17:03Z",
  "bewerbe": {
   "v1": {
    "label": "V1",
@@ -275,7 +275,7 @@
    "label": "W1",
    "farbe": "w1",
    "liga": "WTTV, 3. Klasse B",
-   "stand": "2026-12-16",
+   "stand": "2026-12-19",
    "tabelle": [
     {
      "platz": 1,
@@ -290,6 +290,17 @@
     },
     {
      "platz": 2,
+     "mannschaft": "HAK2",
+     "spiele": 9,
+     "siege": 6,
+     "unentschieden": 3,
+     "niederlagen": 0,
+     "einzel": "52:29",
+     "punkte": 15,
+     "eigen": false
+    },
+    {
+     "platz": 3,
      "mannschaft": "SGWF8",
      "spiele": 9,
      "siege": 7,
@@ -297,17 +308,6 @@
      "niederlagen": 1,
      "einzel": "51:28",
      "punkte": 15,
-     "eigen": false
-    },
-    {
-     "platz": 3,
-     "mannschaft": "HAK2",
-     "spiele": 8,
-     "siege": 6,
-     "unentschieden": 2,
-     "niederlagen": 0,
-     "einzel": "47:24",
-     "punkte": 14,
      "eigen": false
     },
     {
@@ -323,6 +323,17 @@
     },
     {
      "platz": 5,
+     "mannschaft": "DOEB3",
+     "spiele": 9,
+     "siege": 3,
+     "unentschieden": 3,
+     "niederlagen": 3,
+     "einzel": "38:38",
+     "punkte": 9,
+     "eigen": true
+    },
+    {
+     "platz": 6,
      "mannschaft": "LSV6",
      "spiele": 9,
      "siege": 3,
@@ -331,17 +342,6 @@
      "einzel": "42:44",
      "punkte": 9,
      "eigen": false
-    },
-    {
-     "platz": 6,
-     "mannschaft": "DOEB3",
-     "spiele": 8,
-     "siege": 3,
-     "unentschieden": 2,
-     "niederlagen": 3,
-     "einzel": "33:33",
-     "punkte": 8,
-     "eigen": true
     },
     {
      "platz": 7,

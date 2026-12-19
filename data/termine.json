@@ -1,6 +1,6 @@
 {
  "format": "doeb-termine/1",
- "stand": "2026-12-18T10:17:02Z",
+ "stand": "2026-12-19T12:17:02Z",
  "quelle": "Nextcloud (Mac Mini, gefiltert)",
  "bewerbe": {
   "w1": {
@@ -587,7 +587,7 @@
      "datumGenau": true,
      "zeit": "19:00",
      "hinweis": null,
-     "bestaetigt": false,
+     "bestaetigt": true,
      "spieler": "Richi, Max, Bary",
      "einzel": [
       {
@@ -677,9 +677,9 @@
      "runde": 9,
      "ha": "H",
      "gegner": "HAK2",
-     "status": "upcoming",
-     "punkteEigen": null,
-     "punkteGegner": null,
+     "status": "past",
+     "punkteEigen": 5,
+     "punkteGegner": 5,
      "datum": "2026-12-18",
      "datumGenau": true,
      "zeit": "19:00",
