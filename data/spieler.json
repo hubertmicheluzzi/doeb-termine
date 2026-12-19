@@ -1,6 +1,6 @@
 {
  "format": "doeb-spieler/1",
- "stand": "2026-12-16T00:25:46Z",
+ "stand": "2026-12-19T12:47:04Z",
  "bewerbe": {
   "w1": {
    "label": "W1",
@@ -31,12 +31,12 @@
   {
    "name": "Bary",
    "einzel": [
-    29,
-    12
+    30,
+    14
    ],
    "saetze": [
-    99,
-    63
+    103,
+    69
    ],
    "doppel": [
     0,
@@ -44,9 +44,48 @@
    ],
    "teams": {
     "v1": 9,
-    "w1": 8
+    "w1": 9
    },
    "spiele": [
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "VII",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Johannes",
+     "gegnerTeam": "HAK2",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "V",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Björn",
+     "gegnerTeam": "HAK2",
+     "saetze": "3:0",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "III",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Raffael",
+     "gegnerTeam": "HAK2",
+     "saetze": "0:3",
+     "sieg": false
+    },
     {
      "datum": "2026-12-15",
      "bewerb": "v1",
@@ -1746,22 +1785,74 @@
   {
    "name": "Richi",
    "einzel": [
-    17,
-    12
+    18,
+    14
    ],
    "saetze": [
-    65,
-    57
+    70,
+    64
    ],
    "doppel": [
     2,
-    8
+    9
    ],
    "teams": {
     "v1": 5,
-    "w1": 8
+    "w1": 9
    },
    "spiele": [
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "VIII",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Raffael",
+     "gegnerTeam": "HAK2",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "IV",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Johannes",
+     "gegnerTeam": "HAK2",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "Max",
+     "gegner": "Johannes / Raffael",
+     "gegnerTeam": "HAK2",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "I",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Björn",
+     "gegnerTeam": "HAK2",
+     "saetze": "3:1",
+     "sieg": true
+    },
     {
      "datum": "2026-12-15",
      "bewerb": "v1",
@@ -2875,22 +2966,74 @@
   {
    "name": "Max",
    "einzel": [
-    6,
+    9,
     16
    ],
    "saetze": [
-    34,
-    54
+    43,
+    57
    ],
    "doppel": [
     2,
-    7
+    8
    ],
    "teams": {
     "v1": 1,
-    "w1": 8
+    "w1": 9
    },
    "spiele": [
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "VI",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Raffael",
+     "gegnerTeam": "HAK2",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "IX",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Björn",
+     "gegnerTeam": "HAK2",
+     "saetze": "3:1",
+     "sieg": true
+    },
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "IIIA",
+     "art": "Doppel",
+     "partner": "Richi",
+     "gegner": "Johannes / Raffael",
+     "gegnerTeam": "HAK2",
+     "saetze": "1:3",
+     "sieg": false
+    },
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "II",
+     "art": "Einzel",
+     "partner": null,
+     "gegner": "Johannes",
+     "gegnerTeam": "HAK2",
+     "saetze": "3:1",
+     "sieg": true
+    },
     {
      "datum": "2026-12-03",
      "bewerb": "w1",
@@ -5132,17 +5275,28 @@
    "paar": "Max / Richi",
    "bilanz": [
     2,
-    7
+    8
    ],
    "saetze": [
-    12,
-    22
+    13,
+    25
    ],
    "teams": {
     "v1": 1,
-    "w1": 8
+    "w1": 9
    },
    "spiele": [
+    {
+     "datum": "2026-12-18",
+     "bewerb": "w1",
+     "team": "W1",
+     "runde": "1.9",
+     "nr": "IIIA",
+     "gegner": "Johannes / Raffael",
+     "gegnerTeam": "HAK2",
+     "saetze": "1:3",
+     "sieg": false
+    },
     {
      "datum": "2026-12-03",
      "bewerb": "w1",
